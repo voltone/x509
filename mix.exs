@@ -61,7 +61,7 @@ defmodule X509.MixProject do
       extras: ["CHANGELOG.md", "README.md"],
       source_ref: "v#{@version}",
       source_url: @source_url,
-      formatters: ["html"]
+      formatters: ["html", "markdown"]
     ]
   end
 end
